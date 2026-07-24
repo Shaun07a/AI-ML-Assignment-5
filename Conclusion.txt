@@ -1,0 +1,12 @@
+This project compares the performance of Decision Tree and Random Forest classifiers for predicting 
+employee attrition using the IBM HR Analytics Employee Attrition dataset. Data preprocessing included 
+checking for missing values, removing unnecessary columns, encoding categorical variables, and splitting 
+the dataset into training and testing sets. Both models were trained using the same dataset and 
+evaluated using Accuracy, Precision, Recall, F1-Score, and Confusion Matrices. The Random Forest 
+classifier generally performed better because it combines predictions from multiple decision trees, 
+reducing overfitting and improving generalization. Feature importance analysis also provided insights 
+into the variables that most strongly influence employee attrition. One limitation of Decision Trees is their 
+tendency to overfit the training data, especially when the tree grows deep. A limitation of Random Forest 
+is that it requires more computational resources and is less interpretable than a single Decision Tree. 
+Overall, Random Forest is the preferred model for this classification task because it provides higher 
+predictive performance and greater robustness.

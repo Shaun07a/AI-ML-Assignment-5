@@ -1,0 +1,15 @@
+Observation 1
+
+The Random Forest classifier generally achieves higher Accuracy and F1-Score than the Decision Tree classifier because it combines predictions from multiple trees.
+
+Observation 2
+
+The Decision Tree model is easier to interpret but is more likely to overfit the training data.
+
+Observation 3
+
+The confusion matrices show that Random Forest reduces the number of misclassified employees compared to the Decision Tree model.
+
+Observation 4
+
+The feature importance plot highlights the variables that contribute most to predicting employee attrition, making the Random Forest model useful for understanding influential factors.
